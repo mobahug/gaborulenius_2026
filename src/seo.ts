@@ -1,10 +1,10 @@
 import type { AppLocale } from "./i18n/messages";
 
-export const SITE_URL = "https://mobahug.github.io/gaborulenius/";
+export const SITE_URL = "https://mobahug.github.io/gaborulenius_2026/";
 export const SITE_NAME = "Gábor Ulenius Portfolio";
 /** The card shown where the address is shared (tools/social/render.mjs). */
 // ?v changes with the picture, so apps that cache previews fetch it again.
-export const SOCIAL_IMAGE_URL = `${SITE_URL}social-card.jpg?v=2`;
+export const SOCIAL_IMAGE_URL = `${SITE_URL}social-card.jpg?v=3`;
 export const SOCIAL_IMAGE_WIDTH = 1200;
 export const SOCIAL_IMAGE_HEIGHT = 630;
 const PROFILE_IMAGE_URL = `${SITE_URL}profile2-small.webp`;

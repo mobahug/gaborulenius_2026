@@ -49,11 +49,11 @@ jobs:
         run: |
           npm run preview -- --host 127.0.0.1 --port 4173 --strictPort &
           for attempt in $(seq 1 30); do
-            curl -sf http://127.0.0.1:4173/gaborulenius/ > /dev/null && break
+            curl -sf http://127.0.0.1:4173/gaborulenius_2026/ > /dev/null && break
             sleep 1
           done
           mkdir -p .lighthouse
-          npx -y lighthouse@13.0.2 http://127.0.0.1:4173/gaborulenius/ \
+          npx -y lighthouse@13.0.2 http://127.0.0.1:4173/gaborulenius_2026/ \
             --form-factor=mobile --screenEmulation.mobile \
             --throttling-method=simulate --quiet \
             --output=json --output-path=.lighthouse/mobile.json \

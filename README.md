@@ -4,10 +4,10 @@ The portfolio of Gábor Ulenius, Full-Stack Developer in Espoo, Finland: one
 scroll-driven journey through five films, with the real content — semantic
 HTML, in English and Finnish — held still over them.
 
-**Live:** [mobahug.github.io/gaborulenius](https://mobahug.github.io/gaborulenius/)
+**Live:** [mobahug.github.io/gaborulenius_2026](https://mobahug.github.io/gaborulenius_2026/)
 · **Quick read**, the essentials on one calm page:
-[`?read`](https://mobahug.github.io/gaborulenius/?read)
-· **Suomeksi:** [`?lang=fi`](https://mobahug.github.io/gaborulenius/?lang=fi)
+[`?read`](https://mobahug.github.io/gaborulenius_2026/?read)
+· **Suomeksi:** [`?lang=fi`](https://mobahug.github.io/gaborulenius_2026/?lang=fi)
 
 <p>
   <img src="docs/images/cover.jpg" alt="The cover: Hi, I'm Gábor, on a jungle path" width="49%" />
@@ -65,7 +65,7 @@ afconvert (`tools/audio`), and the share card and icons are drawn by
 
 ```bash
 npm ci
-npm run dev          # http://localhost:5173/gaborulenius/
+npm run dev          # http://localhost:5173/gaborulenius_2026/
 npm test             # unit tests (Vitest)
 npm run build
 npm run test:e2e     # browser smoke tests of the build (Google Chrome)

@@ -13,7 +13,7 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [["github"], ["html", { open: "never" }]] : "list",
   use: {
-    baseURL: `http://127.0.0.1:${PORT}/gaborulenius/`,
+    baseURL: `http://127.0.0.1:${PORT}/gaborulenius_2026/`,
     trace: "retain-on-failure",
   },
   projects: [
@@ -32,7 +32,7 @@ export default defineConfig({
   ],
   webServer: {
     command: `npm run preview -- --host 127.0.0.1 --port ${PORT} --strictPort`,
-    url: `http://127.0.0.1:${PORT}/gaborulenius/`,
+    url: `http://127.0.0.1:${PORT}/gaborulenius_2026/`,
     reuseExistingServer: !process.env.CI,
     timeout: 60_000,
   },

@@ -112,7 +112,7 @@ const card = `<!doctype html><html><head><style>${base}
     <p class="role">Full-Stack Developer · Espoo, Finland</p>
     <p class="focus">Healthcare data platforms · Cloud · AI</p>
   </div>
-  <div class="address">mobahug.github.io/gaborulenius</div>
+  <div class="address">mobahug.github.io/gaborulenius_2026</div>
 </body></html>`;
 
 /** The morpho, square: on the jungle's green, or on nothing (the favicon). */
